@@ -1,7 +1,7 @@
 *.filter
 test*
 dev/
-tiers.txt
+.tiers.txt
 
 
 .cache/
