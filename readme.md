@@ -13,22 +13,20 @@ This filter is based on those problems I had with other filter generators:
 
 ## Market Evaluator
 
-**Evaluates item prices across [the following categories](#evaluated-categories) against Divine Orbs, using data from *[poe.ninja](https://poe.ninja)*.**
-
-This helps to create items tiers for the **loot filter**.
+**Evaluates item prices across [the following categories](#evaluated-categories) using data from *[poe.ninja](https://poe.ninja)*.**
 
 ![screenshot](chart_screenshot.webp)
 
-### How does it work? 
+### How are prices evaluated? 
 
-The script retrieves pricing data for the current trade league from *[poe.ninja](https://poe.ninja)*'s *[API](https://poe.ninja/docs/api)*.  
-Prices are normalized to eliminiate the effects of market-wide price shifts.
+The script retrieves pricing data for the current trade league from *[poe.ninja's](https://poe.ninja)* *[API](https://poe.ninja/docs/api)*.
 
-During the league, the overall market price level will inflate. This means that looking at an item's displayed price on *[poe.ninja](https://poe.ninja)* or in the in-game *Currency Exchange* does not always give a good picture of its value compared to other items.
+For evaluating an item value for a loot filter, **looking at it's value is not enough**, because **natural market inflation** during the league lifespan.  
+Inflation will make all items shift up in tiers during the league, which is unwanted.
 
-Prices are converted to Divine Orb values and then normalized using an arbitrary score of 1 million for the most expensive item. All other scores are calculated relative to it.
+Prices here are normalized using an arbitrary score of 1 million for the most expensive item. All other scores are calculated relative to it to eliminiate the effects of market-wide price shifts.
 
-**The resulting score is not a Divine Orb price**. It represents the item's **relative market value** compared to other items in the dataset, independently of broad market-wide price changes.
+**The resulting score represents the item's real buying power instead of just it's trade value.**
 
 ### Evaluated categories
 
