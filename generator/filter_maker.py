@@ -363,4 +363,4 @@ def make_filter(report_path: Path, output_path: Path) -> None:
 
     with open(Path(output_path, "zen.filter"), "wb") as file:
         file.write(filter_res.encode("utf-8"))
-        print(f"Filter generated at {output_path}")
+        print(f"Filter generated at {output_path.absolute()}")
