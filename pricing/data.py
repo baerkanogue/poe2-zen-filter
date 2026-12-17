@@ -39,7 +39,7 @@ class LeagueInfo:
     pretty_name: str
 
 
-def get_report() -> Report | None:
+def get_report(prepare_for_webpage: bool) -> Report | None:
     global is_cooldown_done
     create_cache_dirs()
 
@@ -69,7 +69,8 @@ def get_report() -> Report | None:
     items: list[Item] = get_items(league_info.id_name, types)
     items = sort_normalize_and_scale_values(items)
 
-    get_icons(items)
+    if prepare_for_webpage:
+        get_icons(items)
     calculate_log_scores(items)
     write_report(items)
 

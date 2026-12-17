@@ -23,7 +23,7 @@ GRADIENT_COLORS: list[Color] = [
 
 
 def main(open_webpage: bool) -> None:
-    report: data.Report | None = data.get_report()
+    report: data.Report | None = data.get_report(open_webpage)
 
     if not report:
         return
