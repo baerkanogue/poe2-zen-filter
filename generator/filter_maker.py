@@ -80,9 +80,9 @@ def make_filter(report_path: Path, output_path: Path) -> None:
         RC.set_minimap_icon(tiers.GEAR.minimap_icon),
         RC.set_notification(tiers.GEAR.notification),
         RC.set_ground_effect(tiers.GEAR.ground_effect),
-        RC.set_base_type(
+        RC.set_class_name(
             RC.collection_as_rule_format(
-                ["Uncut Skill Gem", "Uncut Spirit Gem"], use_quotation=True
+                ["Uncut Skill Gems", "Uncut Spirit Gems"], use_quotation=True
             )
         ),
         RC.set_area_level(">=", 79),
@@ -101,9 +101,9 @@ def make_filter(report_path: Path, output_path: Path) -> None:
         RC.set_minimap_icon(tiers.GEAR.minimap_icon),
         RC.set_notification(tiers.GEAR.notification),
         RC.set_ground_effect(tiers.GEAR.ground_effect),
-        RC.set_base_type(
+        RC.set_class_name(
             RC.collection_as_rule_format(
-                ["Uncut Skill Gem", "Uncut Spirit Gem"], use_quotation=True
+                ["Uncut Skill Gems", "Uncut Spirit Gems"], use_quotation=True
             )
         ),
         RC.set_area_level(">=", 79),
@@ -124,7 +124,7 @@ def make_filter(report_path: Path, output_path: Path) -> None:
         RC.set_ground_effect(tiers.GEAR.ground_effect),
         RC.set_class_name(
             RC.collection_as_rule_format(
-                ["Uncut Skill Gem", "Uncut Spirit Gem"], use_quotation=True
+                ["Uncut Skill Gems", "Uncut Spirit Gems"], use_quotation=True
             )
         ),
         RC.set_area_level("<", 79),
@@ -142,8 +142,8 @@ def make_filter(report_path: Path, output_path: Path) -> None:
         RC.set_minimap_icon(tiers.GEAR.minimap_icon),
         RC.set_notification(tiers.GEAR.notification),
         RC.set_ground_effect(tiers.GEAR.ground_effect),
-        RC.set_base_type(
-            RC.collection_as_rule_format(["Uncut Support Gem"], use_quotation=True)
+        RC.set_class_name(
+            RC.collection_as_rule_format(["Uncut Support Gems"], use_quotation=True)
         ),
         RC.set_area_level(">=", 79),
         set_show=False,
@@ -160,8 +160,8 @@ def make_filter(report_path: Path, output_path: Path) -> None:
         RC.set_minimap_icon(tiers.GEAR.minimap_icon),
         RC.set_notification(tiers.GEAR.notification),
         RC.set_ground_effect(tiers.GEAR.ground_effect),
-        RC.set_base_type(
-            RC.collection_as_rule_format(["Uncut Support Gem"], use_quotation=True)
+        RC.set_class_name(
+            RC.collection_as_rule_format(["Uncut Support Gems"], use_quotation=True)
         ),
         RC.set_area_level("<", 79),
         set_show=True,

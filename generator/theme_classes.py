@@ -177,6 +177,7 @@ class ItemClass(StrEnum):
     QUARTERSTAVES = "Quarterstaves"
     QUEST_ITEMS = "Quest Items"
     QUIVERS = "Quivers"
+    RELICS = "Relics"
     RINGS = "Rings"
     SCEPTRES = "Sceptres"
     SKILL_GEMS = "Skill Gems"

@@ -64,7 +64,7 @@ A_TIER = theme.Tier(
         size=45,
         text_color=theme.ColorsRGBA.YELLOW,
         border_color=theme.ColorsRGBA.YELLOW,
-        background_color=theme.ColorsRGBA.TRANSPARENT_HEIGHTH,
+        background_color=theme.ColorsRGBA.BLACK,
     ),
     minimap_icon=theme.MinimapIcon(
         active=True,
@@ -92,7 +92,7 @@ B_TIER = theme.Tier(
         size=40,
         text_color=theme.ColorsRGBA.RED,
         border_color=theme.ColorsRGBA.RED,
-        background_color=theme.ColorsRGBA.TRANSPARENT_HEIGHTH,
+        background_color=theme.ColorsRGBA.BLACK,
     ),
     minimap_icon=theme.MinimapIcon(
         active=True,
@@ -120,7 +120,7 @@ C_TIER = theme.Tier(
         size=35,
         text_color=theme.ColorsRGBA.GREEN,
         border_color=theme.ColorsRGBA.GREEN,
-        background_color=theme.ColorsRGBA.TRANSPARENT_HEIGHTH,
+        background_color=theme.ColorsRGBA.BLACK,
     ),
     minimap_icon=theme.MinimapIcon(
         active=True,
@@ -148,7 +148,7 @@ D_TIER = theme.Tier(
         size=35,
         text_color=theme.ColorsRGBA.BLUE,
         border_color=theme.ColorsRGBA.BLUE,
-        background_color=theme.ColorsRGBA.TRANSPARENT_HEIGHTH,
+        background_color=theme.ColorsRGBA.BLACK,
     ),
     minimap_icon=theme.MinimapIcon(
         active=True,
@@ -176,7 +176,7 @@ E_TIER = theme.Tier(
         size=35,
         text_color=theme.ColorsRGBA.BROWN,
         border_color=theme.ColorsRGBA.BROWN,
-        background_color=theme.ColorsRGBA.TRANSPARENT_SIXTH,
+        background_color=theme.ColorsRGBA.TRANSPARENT_HEIGHTH,
     ),
     minimap_icon=theme.MinimapIcon(
         active=False,
@@ -205,7 +205,7 @@ UNIQUE = theme.Tier(
         size=35,
         text_color=theme.ColorsRGBA.ORANGE,
         border_color=theme.ColorsRGBA.ORANGE,
-        background_color=theme.ColorsRGBA.TRANSPARENT_SIXTH,
+        background_color=theme.ColorsRGBA.BLACK,
     ),
     minimap_icon=theme.MinimapIcon(
         active=True,
@@ -234,7 +234,7 @@ GEAR = theme.Tier(
         size=30,
         text_color=theme.ColorsRGBA.AZURE,
         border_color=theme.ColorsRGBA.AZURE,
-        background_color=theme.ColorsRGBA.TRANSPARENT_SIXTH,
+        background_color=theme.ColorsRGBA.BLACK,
     ),
     minimap_icon=theme.MinimapIcon(
         active=False,
@@ -263,7 +263,7 @@ WAYSTONE = theme.Tier(
         size=30,
         text_color=theme.ColorsRGBA.PURPLE,
         border_color=theme.ColorsRGBA.PURPLE,
-        background_color=theme.ColorsRGBA.TRANSPARENT_SIXTH,
+        background_color=theme.ColorsRGBA.BLACK,
     ),
     minimap_icon=theme.MinimapIcon(
         active=True,
@@ -289,14 +289,14 @@ GOLD_BIG = theme.Tier(
     visible=True,
     label=theme.Label(
         size=40,
-        text_color=theme.ColorsRGBA.YELLOW,
-        border_color=theme.ColorsRGBA.WHITE,
+        text_color=theme.ColorsRGBA.BROWN,
+        border_color=theme.ColorsRGBA.YELLOW,
         background_color=theme.ColorsRGBA.TRANSPARENT_HEIGHTH,
     ),
     minimap_icon=theme.MinimapIcon(
         active=True,
         size=theme.IconSizes.SMALL,
-        color=theme.ColorsPreset.YELLOW,
+        color=theme.ColorsPreset.BROWN,
         shape=theme.Shapes.CIRCLE,
     ),
     notification=theme.Notification(
@@ -317,14 +317,14 @@ GOLD_MEDIUM = theme.Tier(
     visible=True,
     label=theme.Label(
         size=35,
-        text_color=theme.ColorsRGBA.WHITE,
+        text_color=theme.ColorsRGBA.BROWN,
         border_color=theme.ColorsRGBA.WHITE,
         background_color=theme.ColorsRGBA.TRANSPARENT_SIXTH,
     ),
     minimap_icon=theme.MinimapIcon(
         active=True,
         size=theme.IconSizes.SMALL,
-        color=theme.ColorsPreset.WHITE,
+        color=theme.ColorsPreset.BROWN,
         shape=theme.Shapes.CIRCLE,
     ),
     notification=theme.Notification(
