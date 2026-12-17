@@ -1,3 +1,22 @@
+*.filter
+test*
+dev/
+tiers.txt
+
+
+.cache/
+.cache/*
+
+etags*
+
+icons/
+icons/*
+
+chart.html
+
+output
+output/*
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
