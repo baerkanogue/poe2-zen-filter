@@ -330,6 +330,21 @@ def make_filter(report_path: Path, output_path: Path, filter_name: str) -> None:
     )
     filter_res += new_rule
 
+    # hide specific problematic items
+    new_rule = RC.construct_rule(
+        RC.set_font_size(25),
+        RC.set_text_color(theme.ColorsRGBA.GREY),
+        RC.set_background_color(theme.ColorsRGBA.TRANSPARENT_SIXTH),
+        RC.set_class_name(
+            RC.collection_as_rule_format(
+                ["Inscribed Ultimatum", "Trial Coins"], use_quotation=True
+            )
+        ),
+        set_show=False,
+        comment="Hide unfiltered items",
+    )
+    filter_res += new_rule
+
     # hide rest
     new_rule = RC.construct_rule(
         RC.set_font_size(25),

@@ -296,7 +296,7 @@ GOLD_BIG = theme.Tier(
     minimap_icon=theme.MinimapIcon(
         active=True,
         size=theme.IconSizes.SMALL,
-        color=theme.ColorsPreset.BROWN,
+        color=theme.ColorsPreset.YELLOW,
         shape=theme.Shapes.CIRCLE,
     ),
     notification=theme.Notification(
@@ -319,12 +319,12 @@ GOLD_MEDIUM = theme.Tier(
         size=35,
         text_color=theme.ColorsRGBA.BROWN,
         border_color=theme.ColorsRGBA.WHITE,
-        background_color=theme.ColorsRGBA.TRANSPARENT_SIXTH,
+        background_color=theme.ColorsRGBA.TRANSPARENT_HEIGHTH,
     ),
     minimap_icon=theme.MinimapIcon(
         active=True,
         size=theme.IconSizes.SMALL,
-        color=theme.ColorsPreset.BROWN,
+        color=theme.ColorsPreset.WHITE,
         shape=theme.Shapes.CIRCLE,
     ),
     notification=theme.Notification(
