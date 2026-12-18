@@ -22,7 +22,7 @@ GRADIENT_COLORS: list[Color] = [
 ]
 
 
-def main(open_webpage: bool) -> None:
+def make_report_and_chart(open_webpage: bool) -> None:
     report: data.Report | None = data.get_report(open_webpage)
 
     if not report:

@@ -1,4 +1,6 @@
-header_text: str = """
+import time
+
+header_text: str = f"""
 #      
 #      ▀▀▀█▀ █▀▀▀ █▄  █      ▄▀▀ ▀ █ ▄█▄   ▄▄  ▄ ▄▄                           
 #       ▄▀   █▀▀  █ ▀▄█     ▀█▀  █ █  █   █▀▀▀ █▀                             
@@ -9,6 +11,7 @@ header_text: str = """
 #      ▀▀▀   ▀▀█     ▀▀▀   ▀▀▀▀  ▀▀▀ ▀    ▀  ▀  ▀▀▀▀ ▀  ▀  ▀▀   ▀▀█  ▀▀▀  ▀▀▀ 
 #            ▀▀                                                 ▀▀            
 #      
-#            github.com/baerkanogue
+#          Made by: github.com/baerkanogue
+#   Last updated: {time.asctime()}
 #\n\n
 """
