@@ -14,9 +14,6 @@ This filter is designed around the problems I encountered with other loot filter
 - **Too few tier verticality.** When the highest tier starts at around 1 Divine Orb, extremely valuable drops don't feel special enough. The highest-value items now have their own exclusive tiers, with unique sounds and visual effects to make those exceptionally lucky drops super exciting.
 - **Opaque automatic tiering.** Other filter generators don't always make it clear how items are assigned to tiers. This filter uses normalized market values for tier assignment, which makes the tiering useful and transparent.
 
-!!!! PUT IMAGE HERE
-
-
 ## Market Evaluator
 
 **Evaluates item prices across [the following categories](#evaluated-categories) using data from *[poe.ninja](https://poe.ninja)*.**
