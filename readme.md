@@ -2,6 +2,8 @@
 
 **Creates a filter and optionally a webpage to visualize the filter tiering and market data.**
 
+![](./media/readme/filter.webp)
+
 
 - [Why this filter exists?](#zen-filter)
 - [How are tiers created?](#how-are-prices-evaluated-into-tiers)
@@ -45,7 +47,7 @@ All other scores are calculated relative to it to eliminiate the effects of mark
 
 Tier | Colour
 -|-
-GOD | ![](./media/readme/white.webp)
+X | ![](./media/readme/white.webp)
 S | ![](./media/readme/pink.webp)
 A | ![](./media/readme/yellow.webp)
 B | ![](./media/readme/red.webp)

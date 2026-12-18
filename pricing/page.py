@@ -11,7 +11,7 @@ PAGE_CODE: str = """<!DOCTYPE html>
     .icon { width: 32px; height: 32px; object-fit: contain; flex-shrink: 0; }
     .name { width: 280px; flex-shrink: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .track { flex-grow: 1; }
-    .bar { height: 18px; background: #4c78a8; border-radius: 3px; }
+    .bar { height: 18px; background: #4c78a8; border-radius: 6px; }
     .value { width: 110px; text-align: right; flex-shrink: 0; font-variant-numeric: tabular-nums; }
     .header { font-weight: bold; color: #aaa; border-bottom: 1px solid #444; position: sticky; top: 0; background: #1e1e1e; z-index: 3; }
     .icon-spacer { width: 32px; flex-shrink: 0; }
