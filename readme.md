@@ -21,7 +21,7 @@ This filter is designed around the problems I encountered with other loot filter
 
 **Evaluates item prices across [the following categories](#evaluated-categories) using data from *[poe.ninja](https://poe.ninja)*.**
 
-![screenshot](media/chart_screenshot.webp)
+![screenshot](media/readme/chart_screenshot.webp)
 
 ### How are prices evaluated into tiers? 
 
@@ -39,15 +39,14 @@ All other scores are calculated relative to it to eliminiate the effects of mark
 
 Tier | Colour
 -|-
-GOD | <span style="display:inline-block;width:200px;height:20px;background-color:#ffffff;border-radius:10px;"></span>
-S | <span style="display:inline-block;width:200px;height:20px;background-color:#fba6feff;border-radius:10px;"></span>
-A | <span style="display:inline-block;width:200px;height:20px;background-color:#FFD14AFF;border-radius:10px;"></span>
-B | <span style="display:inline-block;width:200px;height:20px;background-color:#FF4935FF;border-radius:10px;"></span>
-C | <span style="display:inline-block;width:200px;height:20px;background-color:#78DF76FF;border-radius:10px;"></span>
-D | <span style="display:inline-block;width:200px;height:20px;background-color:#6892FDFF;border-radius:10px;"></span>
-UNIQUES | <span style="display:inline-block;width:200px;height:20px;background-color:#FF8237FF;border-radius:10px;"></span>
-GEAR | <span style="display:inline-block;width:200px;height:20px;background-color:#97FFE9FF;border-radius:10px;"></span>
-WAYSTONE | <span style="display:inline-block;width:200px;height:20px;background-color:#C98EFF;border-radius:10px;"></span>
+GOD | ![](./media/readme/white.webp)
+S | ![](./media/readme/pink.webp)
+A | ![](./media/readme/yellow.webp)
+B | ![](./media/readme/red.webp)
+C | ![](./media/readme/green.webp)
+D | ![](./media/readme/blue.webp)
+
+*plus other tiers for uniques, gear & gems, waystones and gold...*
 
 ### Evaluated categories
 
