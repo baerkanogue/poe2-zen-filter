@@ -33,9 +33,9 @@ def main(open_webpage: bool) -> None:
     items: list[data.Item] = report.items
     league_name: str = report.league_name
 
-    output_path: Path = Path("chart.html")
-    output_path.write_text(build_page(items, league_name), encoding="utf-8")
-    webbrowser.open(output_path.resolve().as_uri())
+    CHART_PATH: Path = Path("pricing", "output", "chart.html")
+    CHART_PATH.write_text(build_page(items, league_name), encoding="utf-8")
+    webbrowser.open(CHART_PATH.resolve().as_uri())
 
 
 def mix_colors(first: Color, second: Color, blend: float) -> str:

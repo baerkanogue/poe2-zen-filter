@@ -7,7 +7,15 @@ from typing import Any
 from pathlib import Path
 from dataclasses import dataclass, asdict
 
-CACHE_TYPES_PATH = Path(".cache", "types")
+CACHE_PATH = Path("pricing", ".cache")
+ETAGS_PATH = Path(CACHE_PATH, "etags.json")
+CACHE_TYPES_PATH = Path(CACHE_PATH, "types")
+TIME_CACHE_PATH = Path(CACHE_PATH, "time.cache")
+LEAGUES_INFO_PATH = Path(CACHE_PATH, "leagues.json")
+OUTPUT_DIR_PATH = Path("pricing", "output")
+REPORT_FILE_OUTPUT_PATH = Path(OUTPUT_DIR_PATH, "items_report.json")
+ICONS_PATH = Path("media", "icons")
+
 MINUTES_COOLDOWN: int = 5
 USER_AGENT: str = "baerkanogue@gmail.com"
 NORMALIZE_BIAS: int = 1_000_000
@@ -130,7 +138,7 @@ def sort_normalize_and_scale_values(items: list[Item]) -> list[Item]:
 
 
 def write_report(report: list[Item]) -> None:
-    with open(Path("output", "items_report.json"), "w") as file:
+    with open(REPORT_FILE_OUTPUT_PATH, "w") as file:
         json.dump([asdict(value) for value in report], file, indent=4)
 
 
@@ -141,7 +149,7 @@ def convert_div_value(
 
 
 def types_cache_path(cache_name: str) -> Path:
-    return Path(".cache", "types", f"{cache_name.lower()}")
+    return Path("pricing", ".cache", "types", f"{cache_name.lower()}")
 
 
 def get_type_json(league_id: str, type_id: str) -> Any:
@@ -179,7 +187,7 @@ def get_type_json(league_id: str, type_id: str) -> Any:
 
         elif status_code == 200:
             etags[type_id] = response.headers.get("ETag", "")
-            with open(Path(".cache", "etags.json"), "w") as file:
+            with open(ETAGS_PATH, "w") as file:
                 file.write(pretty_json(etags))
             return response.json()
 
@@ -191,7 +199,7 @@ def get_league_info() -> LeagueInfo | None:
     etags: dict[str, str] = load_etags()
     league_etag: str = etags.get("Leagues", "")
     leagues_info_address: str = "https://poe.ninja/poe2/api/economy/leagues"
-    leagues_cache_path = Path(".cache", "leagues.json")
+    leagues_cache_path = LEAGUES_INFO_PATH
 
     headers: dict[str, str] = {}
     headers["User-Agent"] = USER_AGENT
@@ -218,7 +226,7 @@ def get_league_info() -> LeagueInfo | None:
 
         elif status_code == 200:
             etags["Leagues"] = response.headers.get("ETag", "")
-            with open(Path(".cache", "etags.json"), "w") as file:
+            with open(ETAGS_PATH, "w") as file:
                 file.write(pretty_json(etags))
 
             with open(leagues_cache_path, "w") as file:
@@ -233,14 +241,19 @@ def get_league_info() -> LeagueInfo | None:
 
 
 def create_cache_dirs() -> None:
-    paths: list[Path] = [CACHE_TYPES_PATH, Path("icons"), Path("output")]
+    paths: list[Path] = [
+        CACHE_TYPES_PATH,
+        OUTPUT_DIR_PATH,
+        ICONS_PATH,
+        Path("icons"),
+    ]
     for path in paths:
         if not path.exists():
             os.makedirs(path)
 
 
 def load_etags() -> dict[str, str]:
-    etags_path = Path(".cache", "etags.json")
+    etags_path = ETAGS_PATH
     if not etags_path.exists():
         return {}
 
@@ -260,16 +273,15 @@ def read_cached_league_info(leagues_cache_path: Path) -> LeagueInfo:
 
 def is_in_cooldown() -> bool:
     timestamp = time.time()
-    time_cache_path = Path(".cache", "time")
     seconds_cooldown: int = MINUTES_COOLDOWN * 60
 
     print(f"[{time.asctime()}] Starting execution...")
-    if not time_cache_path.exists():
-        with open(time_cache_path, "w") as file:
+    if not TIME_CACHE_PATH.exists():
+        with open(TIME_CACHE_PATH, "w") as file:
             file.write(str(timestamp))
             return False
 
-    with open(time_cache_path, "r") as file:
+    with open(TIME_CACHE_PATH, "r") as file:
         last_timestamp: float = float(file.read())
         if (timestamp - last_timestamp < seconds_cooldown) and (
             timestamp - last_timestamp != 0
@@ -283,7 +295,7 @@ def is_in_cooldown() -> bool:
             print(f"ERROR: {error_message}")
             return True
 
-        with open(time_cache_path, "w") as file:
+        with open(TIME_CACHE_PATH, "w") as file:
             file.write(str(timestamp))
             return False
 
@@ -301,7 +313,7 @@ def get_icons(items: list[Item]) -> None:
         if not icon_address.startswith("http"):
             icon_address = f"https://web.poecdn.com{item_icon}"
 
-        icon_path = Path("icons", f"{item.id_name}{icons_extension}")
+        icon_path = Path(ICONS_PATH, f"{item.id_name}{icons_extension}").absolute()
         item.icon = str(icon_path)
 
         if icon_path.exists():

@@ -9,6 +9,8 @@ GOLD_PILE_BIG_THRESHOLD: int = 4000
 GOLD_PILE_MEDIUM_THRESHOLD: int = 2000
 GOLD_PILE_SMALL_THRESHOLD: int = 350
 
+FILTER_NAME: str = "Zen.filter"
+
 
 def make_filter(report_path: Path, output_path: Path) -> None:
     HEADER_TEXT: str = header_text
@@ -361,6 +363,6 @@ def make_filter(report_path: Path, output_path: Path) -> None:
 
     # endregion
 
-    with open(Path(output_path, "zen.filter"), "wb") as file:
+    with open(Path(output_path, FILTER_NAME), "wb") as file:
         file.write(filter_res.encode("utf-8"))
         print(f"Filter generated at {output_path.absolute()}")

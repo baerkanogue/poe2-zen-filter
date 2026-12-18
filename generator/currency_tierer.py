@@ -1,3 +1,4 @@
+import os
 import json
 import generator.tiers as tiers
 from typing import Any
@@ -71,7 +72,10 @@ def create_tiered_collection(
                 tiered_collection[index].append(item["pretty_name"])
                 break
 
-    with open(Path(".tiers.txt"), "wb") as file:
+    CACHE_PATH = Path("generator", ".cache")
+    if not CACHE_PATH.exists():
+        os.makedirs(CACHE_PATH)
+    with open(Path(CACHE_PATH, ".tiers.txt"), "wb") as file:
         file.write(pformat(tiered_collection, indent=4).encode("utf-8"))
 
     return TierCollectionReport(tiered_collection, ignored_items_count)

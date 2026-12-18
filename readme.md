@@ -15,7 +15,7 @@ This filter is based on those problems I had with other filter generators:
 
 **Evaluates item prices across [the following categories](#evaluated-categories) using data from *[poe.ninja](https://poe.ninja)*.**
 
-![screenshot](chart_screenshot.webp)
+![screenshot](media/chart_screenshot.webp)
 
 ### How are prices evaluated? 
 

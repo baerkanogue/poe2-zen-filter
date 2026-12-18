@@ -53,8 +53,3 @@ __CATEGORY_SECTIONS__
 </body>
 </html>
 """
-
-if __name__ == "__main__":
-    import chart
-
-    chart.main()
