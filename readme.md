@@ -2,9 +2,12 @@
 
 **Creates a filter and optionally a webpage to visualize the filter tiering and market data.**
 
+<div align="center">
+
 ![](./media/readme/filter.webp)
 
-
+</div>
+ 
 - [Why this filter exists?](#zen-filter)
 - [How are tiers created?](#how-are-prices-evaluated-into-tiers)
 - [What are the tiers color?](#tiers-colors)
