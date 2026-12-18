@@ -21,7 +21,13 @@ This filter is designed around the problems I encountered with other loot filter
 
 **Evaluates item prices across [the following categories](#evaluated-categories) using data from *[poe.ninja](https://poe.ninja)*.**
 
+<div align="center">
+
 ![screenshot](media/readme/chart_screenshot.webp)
+
+*Preview of the generated webpage*
+
+</div>
 
 ### How are prices evaluated into tiers? 
 
