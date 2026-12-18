@@ -1,4 +1,3 @@
-import time
 from pathlib import Path
 import generator.tiers as tiers
 from generator.header import header_text
