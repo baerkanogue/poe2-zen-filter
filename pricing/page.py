@@ -3,6 +3,7 @@ PAGE_CODE: str = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <title>Pricing Chart</title>
+<link rel="icon" href="__FAVICON__">
 <style>
     h2 { text-align: center; }
     body { font-family: sans-serif; background: #1e1e1e; color: #ddd; margin: 0 auto; max-width: 900px; padding: 16px; }

@@ -1,9 +1,10 @@
 import html
 import webbrowser
-from pathlib import Path
-from urllib.parse import quote
 from . import data
 from . import page
+from pathlib import Path
+from urllib.parse import quote
+from random import randrange
 
 PAGE_TEMPLATE: str = page.PAGE_CODE
 TRANSITION_LENGTH: float = 0.05
@@ -68,6 +69,10 @@ def get_bar_color(fraction: float) -> str:
 
 
 def build_page(items: list[data.Item], league_name: str) -> str:
+    items_highest_index: int = len(items) - 1
+    favicon_rng_index: int = randrange(0, items_highest_index)
+    favicon: str = quote(str(Path(items[favicon_rng_index].icon)))
+
     rows: list[str] = [build_row(item) for item in items]
 
     rows_by_category: dict[str, list[str]] = {}
@@ -85,6 +90,7 @@ def build_page(items: list[data.Item], league_name: str) -> str:
     title: str = f"{html.escape(league_name)} Pricing Chart"
     return (
         PAGE_TEMPLATE.replace("__TITLE__", title)
+        .replace("__FAVICON__", favicon)
         .replace("__ROWS__", "\n".join(rows))
         .replace("__CATEGORY_SECTIONS__", "\n".join(category_sections))
     )

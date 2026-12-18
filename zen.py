@@ -14,20 +14,26 @@ def main() -> None:
     generate_filter(FILTER_NAME, OUTPUT_DIR)
 
     if ask_bool_input("Auto-update filter?"):
-        auto_update_filter()
-        print("Filter updated.")
-
+        if auto_update_filter():
+            print("Filter updated.")
+        else:
+            print("Game files not found.")
     input("Press Enter to exit...")
 
 
-def auto_update_filter() -> None:
+def auto_update_filter() -> bool:
     filter_game_file_path = Path(get_filter_path(), FILTER_NAME)
+    if not filter_game_file_path.exists():
+        return False
+
     filter_generated_file_path = Path(OUTPUT_DIR, FILTER_NAME)
 
     with open(filter_game_file_path, "wb") as game_filter:
         with open(filter_generated_file_path, "r") as generated_filter:
             generated_file_content: str = generated_filter.read()
             game_filter.write(generated_file_content.encode("utf-8"))
+
+    return True
 
 
 def get_filter_path() -> Path:
