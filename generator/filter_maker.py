@@ -340,8 +340,13 @@ def make_filter(report_path: Path, output_path: Path, filter_name: str) -> None:
                 ["Inscribed Ultimatum", "Trial Coins"], use_quotation=True
             )
         ),
+        RC.set_base_type(
+            RC.collection_as_rule_format(
+                ["Transmutation Shard", "Regal Shard"], use_quotation=True
+            )
+        ),
         set_show=False,
-        comment="Hide unfiltered items",
+        comment="Hide specific problematic items",
     )
     filter_res += new_rule
 

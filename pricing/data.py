@@ -20,6 +20,11 @@ MINUTES_COOLDOWN: int = 5
 USER_AGENT: str = "baerkanogue@gmail.com"
 NORMALIZE_BIAS: int = 1_000_000
 
+EXCLUDED_ITEMS_ID: list[str] = [
+    "regal-shard",
+    "transmutation-shard",
+]
+
 is_cooldown_done: bool = False
 cooldown_error: str = "API cooldown while ressources not downloaded."
 
@@ -102,6 +107,9 @@ def get_items(league_id: str, types_id: list[str]) -> list[Item]:
             file.write(pretty_json(type_json))
 
         for index, data in enumerate(type_json["lines"]):
+            if data["id"] in EXCLUDED_ITEMS_ID:
+                continue
+
             new_item: Item = Item(
                 id_name=data["id"],
                 pretty_name=type_json["items"][index]["name"],
