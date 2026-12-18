@@ -1,5 +1,8 @@
 # Path of Exile 2: Market Evaluator & Filter Generator
 
+**Creates a filter and optionally a webpage to visualize the filter tiering and market data.**
+
+
 - [Why this filter exists?](#zen-filter)
 - [How are tiers created?](#how-are-prices-evaluated-into-tiers)
 - [What are the tiers color?](#tiers-colors)
@@ -18,12 +21,7 @@ This filter is designed around the problems I encountered with other loot filter
 
 **Evaluates item prices across [the following categories](#evaluated-categories) using data from *[poe.ninja](https://poe.ninja)*.**
 
-<div align="center">
-  
 ![screenshot](media/readme/chart_screenshot.webp)
-*Preview of the generated webpage.*
-
-</div>
 
 ### How are prices evaluated into tiers? 
 
