@@ -17,6 +17,8 @@ def main() -> None:
         auto_update_filter()
         print("Filter updated.")
 
+    input("Press Enter to exit...")
+
 
 def auto_update_filter() -> None:
     filter_game_file_path = Path(get_filter_path(), FILTER_NAME)

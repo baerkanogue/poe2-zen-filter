@@ -21,4 +21,4 @@ if (-not $are_modules_installed) {
 }
 
 & "$VENV_PATH\Scripts\python.exe" zen.py
-exit $LASTEXITCODEd
+exit $LASTEXITCODE

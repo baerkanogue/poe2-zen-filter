@@ -1,5 +1,10 @@
 #!/usr/bin/env bash
 
+if [ ! -t 0 ]; then
+    konsole -e "$0" "$@"
+    exit
+fi
+
 set -e
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 

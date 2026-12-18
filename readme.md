@@ -66,4 +66,4 @@ D | ![](./media/readme/blue.webp)
 ### Running the project
 
 **You need [Python](https://wiki.python.org/python/getting-started/BeginnersGuide/Download.html) installed to run this project.**  
-**[Download](https://github.com/baerkanogue/poe2-zen-filter/archive/refs/heads/main.zip)** the project as ZIP file, extract it and run **[run.sh](run.sh) for Linux** or **[run.ps1](run.ps1) for Windows**.
+**[Download](https://github.com/baerkanogue/poe2-zen-filter/archive/refs/heads/main.zip)** the project as ZIP file, extract it and run **[run.sh](run.sh) for Linux** or **[run.bat](run.bat)** (which call [win.ps1](win.ps1)) **for Windows**.
