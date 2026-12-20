@@ -330,23 +330,33 @@ def make_filter(report_path: Path, output_path: Path, filter_name: str) -> None:
     )
     filter_res += new_rule
 
-    # hide specific problematic items
+    # hide specific problematic items by class
     new_rule = RC.construct_rule(
-        RC.set_font_size(25),
-        RC.set_text_color(theme.ColorsRGBA.GREY),
-        RC.set_background_color(theme.ColorsRGBA.TRANSPARENT_SIXTH),
+        RC.set_font_size(tiers.E_TIER.label.size),
+        RC.set_text_color(tiers.E_TIER.label.text_color),
+        RC.set_background_color(tiers.E_TIER.label.background_color),
         RC.set_class_name(
             RC.collection_as_rule_format(
                 ["Inscribed Ultimatum", "Trial Coins"], use_quotation=True
             )
         ),
+        set_show=False,
+        comment="Hide specific problematic items by class",
+    )
+    filter_res += new_rule
+
+    # hide specific problematic items by type
+    new_rule = RC.construct_rule(
+        RC.set_font_size(tiers.E_TIER.label.size),
+        RC.set_text_color(tiers.E_TIER.label.text_color),
+        RC.set_background_color(tiers.E_TIER.label.background_color),
         RC.set_base_type(
             RC.collection_as_rule_format(
                 ["Transmutation Shard", "Regal Shard"], use_quotation=True
             )
         ),
         set_show=False,
-        comment="Hide specific problematic items",
+        comment="Hide specific problematic items by type",
     )
     filter_res += new_rule
 
