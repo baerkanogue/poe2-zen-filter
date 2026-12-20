@@ -52,7 +52,7 @@ def make_filter(report_path: Path, output_path: Path, filter_name: str) -> None:
     )
     filter_res += new_rule
 
-    # waystone
+    # waystones & tablets
     new_rule = RC.construct_rule(
         RC.set_font_size(tiers.WAYSTONE.label.size),
         RC.set_text_color(tiers.WAYSTONE.label.text_color),
@@ -63,11 +63,11 @@ def make_filter(report_path: Path, output_path: Path, filter_name: str) -> None:
         RC.set_ground_effect(tiers.WAYSTONE.ground_effect),
         RC.set_class_name(
             RC.collection_as_rule_format(
-                [theme.ItemClass.WAYSTONES], use_quotation=True
+                [theme.ItemClass.WAYSTONES, theme.ItemClass.TABLET], use_quotation=True
             )
         ),
         set_show=tiers.WAYSTONE.visible,
-        comment=tiers.WAYSTONE.name,
+        comment="Waystones & tablets",
     )
     filter_res += new_rule
 
